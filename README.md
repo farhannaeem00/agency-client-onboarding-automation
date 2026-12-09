@@ -658,6 +658,20 @@ It is not presented as real client work.
 
 Credentials, API keys, passwords, and access tokens are never committed to this repository.
 
+
+## Current project status
+
+The repository contains two exported n8n workflow definitions. Both exports are **inactive** and are provided for review/import; this repository does not host a running n8n instance or a live onboarding service. Before activating either workflow, import it into your own n8n instance, reconnect Supabase/SMTP/Notion credentials, configure the Workflow 2 form URL in Workflow 1's welcome email, and replace the agency notification placeholder address in Workflow 2 with an address you control.
+
+The workflow exports reference credential names/IDs only; credentials and secret values are not included. Verify every integration in a test workspace before processing real client information.
+
+## Known configuration requirements
+
+- Workflow 1 requires its welcome-email intake URL to be configured using the `[CONFIGURE_WORKFLOW_2_FORM_URL]` placeholder.
+- Workflow 2 uses `agency-admin@example.com` as a placeholder recipient for team and error notifications. Replace it before activation.
+- Both workflows require valid Supabase, SMTP, and (for Workflow 2) Notion credentials configured inside n8n.
+- The workflows have not been represented as live or production-tested by this repository.
+
 ---
 
 ## 👤 Author
