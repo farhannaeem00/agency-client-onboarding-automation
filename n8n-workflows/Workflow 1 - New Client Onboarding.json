@@ -249,10 +249,10 @@
     },
     {
       "parameters": {
-        "fromEmail": "codewithfarhan07@gmail.com",
+        "fromEmail": "agency-notifications@example.com",
         "toEmail": "={{ $json.email }}",
-        "subject": "Welcome to GrowthFlow Agency!",
-        "html": "=Hi {{ $json.client_name }},<br><br>Welcome to GrowthFlow Agency! We're excited to work with {{ $json.company_name }}.<br><br>Please complete your onboarding intake form using this link:<br><a href=\"[CONFIGURE_WORKFLOW_2_FORM_URL]\">Complete your onboarding form</a><br><br>Before activating this workflow, replace [CONFIGURE_WORKFLOW_2_FORM_URL] with the production URL from Workflow 2.<br><br>Best,<br>GrowthFlow Agency",
+        "subject": "Welcome to AgencyFlow!",
+        "html": "=Hi {{ $json.client_name }},<br><br>Welcome to AgencyFlow! We're excited to work with {{ $json.company_name }}.<br><br>Please complete your onboarding intake form using this link:<br><a href=\"[CONFIGURE_WORKFLOW_2_FORM_URL]\">Complete your onboarding form</a><br><br>Before activating this workflow, replace [CONFIGURE_WORKFLOW_2_FORM_URL] with the production URL from Workflow 2.<br><br>Best,<br>AgencyFlow",
         "options": {}
       },
       "type": "n8n-nodes-base.emailSend",
