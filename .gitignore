@@ -22,3 +22,15 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.temp
+
+# Dependencies and generated files
+node_modules/
+.npm/
+dist/
+build/
+coverage/
+
+# Local databases and runtime state
+*.db
+*.sqlite-journal
+.n8n/
