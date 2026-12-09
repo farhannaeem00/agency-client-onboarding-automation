@@ -244,7 +244,7 @@
     {
       "parameters": {
         "fromEmail": "codewithfarhan07@gmail.com",
-        "toEmail": "codewithfarhan07@gmail.com",
+        "toEmail": "agency-admin@example.com",
         "subject": "New Client Onboarding Completed",
         "html": "=🎉 New client onboarding is complete.<br><br> Client: {{ $('Find Client').item.json.company_name }}<br><br> Service: {{ $('Find Client').item.json.service }}<br><br> Website: {{ $('On form submission').item.json['Website URL'] }}<br><br> The project workspace and onboarding tasks have been created.",
         "options": {}
@@ -350,7 +350,7 @@
     {
       "parameters": {
         "fromEmail": "codewithfarhan07@gmail.com",
-        "toEmail": "codewithfarhan07@gmail.com",
+        "toEmail": "agency-admin@example.com",
         "subject": "AgencyFlow Error - Notion Integration Failed ",
         "emailFormat": "=html",
         "html": "=A Notion page creation failed for client: {{ $('Find Client').item.json.company_name }}.<br><br>Error: {{ $json.error }}<br><br>Please create their workspace manually and investigate.",
